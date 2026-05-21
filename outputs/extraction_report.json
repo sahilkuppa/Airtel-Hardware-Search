@@ -1,0 +1,774 @@
+{
+  "run_timestamp": "2026-04-30T03:38:52.576619",
+  "inputs": {
+    "nokia_pdf": "C:\\Users\\A1QC4LXT\\OneDrive - Airtelworld\\SAHILKUPPA_Shared\\RAG_yt\\data\\Nokia\\Nokia_AirScale_Radio_Description.pdf",
+    "ericsson_dir": "C:\\Users\\A1QC4LXT\\OneDrive - Airtelworld\\SAHILKUPPA_Shared\\RAG_yt\\data\\Ericsson\\Product Description",
+    "excel": "C:\\Users\\A1QC4LXT\\OneDrive - Airtelworld\\SAHILKUPPA_Shared\\RAG_yt\\data\\rrus_data_combined.xlsx"
+  },
+  "steps": {
+    "excel_to_sqlite": {
+      "source": "C:\\Users\\A1QC4LXT\\OneDrive - Airtelworld\\SAHILKUPPA_Shared\\RAG_yt\\data\\rrus_data_combined.xlsx",
+      "total_rows": 163,
+      "nokia_rows": 89,
+      "ericsson_rows": 74,
+      "db_path": "C:\\Users\\A1QC4LXT\\OneDrive - Airtelworld\\SAHILKUPPA_Shared\\RAG_yt\\ahemv2\\outputs\\radio_specs.db",
+      "status": "success"
+    },
+    "ericsson_extraction": {
+      "vendor": "Ericsson",
+      "pdfs_processed": 35,
+      "total_chunks": 1022,
+      "errors": []
+    },
+    "nokia_extraction": {
+      "vendor": "Nokia",
+      "source_file": "Nokia_AirScale_Radio_Description.pdf",
+      "sections_found": 148,
+      "total_chunks": 1287,
+      "errors": [],
+      "section_list": [
+        {
+          "model": "ARGA",
+          "full_name": "7.1.1 AirScale RFM 6T6R B1/n1 480 W (ARGA)",
+          "pages": "95–103"
+        },
+        {
+          "model": "ARGB",
+          "full_name": "7.1.2 AirScale RFM 6T6R B1/n1 480 W (ARGB)",
+          "pages": "104–112"
+        },
+        {
+          "model": "AREA",
+          "full_name": "7.1.3 AirScale RFM 6T6R B3/n3 480 W (AREA)",
+          "pages": "113–121"
+        },
+        {
+          "model": "AREC",
+          "full_name": "7.1.4 AirScale RFM 6T6R B3/n3 480 W (AREC)",
+          "pages": "122–130"
+        },
+        {
+          "model": "ARCA",
+          "full_name": "7.1.5 AirScale RFM 6T6R B5/n5 480 W (ARCA)",
+          "pages": "131–139"
+        },
+        {
+          "model": "ARHA",
+          "full_name": "7.1.6 AirScale RFM 6T6R B7/n7 360 W (ARHA)",
+          "pages": "140–148"
+        },
+        {
+          "model": "ARDA",
+          "full_name": "7.1.7 AirScale RFM 6T6R B8/n8 480 W (ARDA)",
+          "pages": "149–157"
+        },
+        {
+          "model": "ARDB",
+          "full_name": "7.1.8 AirScale RFM 6T6R B8/n8 480 W (ARDB)",
+          "pages": "158–166"
+        },
+        {
+          "model": "ARDC",
+          "full_name": "7.1.9 AirScale RFM 6T6R B8/n8 (J) 480 W (ARDC)",
+          "pages": "167–175"
+        },
+        {
+          "model": "ARMA",
+          "full_name": "7.1.10 AirScale RFM 6T6R B20/n20 360 W (ARMA)",
+          "pages": "176–184"
+        },
+        {
+          "model": "ARPA",
+          "full_name": "7.1.11 AirScale RFM 6T6R B28/n28 360 W (ARPA)",
+          "pages": "185–193"
+        },
+        {
+          "model": "ARPB",
+          "full_name": "7.1.12 AirScale RFM 6T6R B28/n28 360 W (ARPB)",
+          "pages": "194–202"
+        },
+        {
+          "model": "AHSA",
+          "full_name": "7.2.1 AirScale RRH 2T B32/B75 120 W (AHSA)",
+          "pages": "203–209"
+        },
+        {
+          "model": "AHSB",
+          "full_name": "7.2.2 AirScale RRH 4T B32/B75  (n75) 320 W (AHSB)",
+          "pages": "210–216"
+        },
+        {
+          "model": "FHEL",
+          "full_name": "7.2.3 AirScale RRH 2T2R B3/n3 120 W (FHEL)",
+          "pages": "217–223"
+        },
+        {
+          "model": "FHDI",
+          "full_name": "7.2.4 AirScale RRH 2T2R 900J 120 W (FHDI)",
+          "pages": "224–231"
+        },
+        {
+          "model": "FHKA",
+          "full_name": "7.2.5 AirScale RRH 2T2R B11 120 W (FHKA)",
+          "pages": "232–238"
+        },
+        {
+          "model": "FHPD",
+          "full_name": "7.2.6 AirScale RRH 2T2R B28/n28 120 W (FHPD)",
+          "pages": "239–246"
+        },
+        {
+          "model": "FHPG",
+          "full_name": "7.2.7 AirScale RRH 2T2R 700 120 W (FHPG)",
+          "pages": "247–253"
+        },
+        {
+          "model": "AHGA",
+          "full_name": "7.2.8 AirScale RRH 2T4R B1/n1 120 W (AHGA)",
+          "pages": "254–261"
+        },
+        {
+          "model": "AHGC",
+          "full_name": "7.2.9 AirScale RRH 2T4R B1/n1 120 W (AHGC)",
+          "pages": "262–269"
+        },
+        {
+          "model": "AHEC",
+          "full_name": "7.2.10 AirScale RRH 2T4R B3/n3 160 W (AHEC)",
+          "pages": "270–277"
+        },
+        {
+          "model": "AHED",
+          "full_name": "7.2.11 AirScale RRH 2T4R B3 160 W (AHED)",
+          "pages": "278–285"
+        },
+        {
+          "model": "AHCG",
+          "full_name": "7.2.12 AirScale RRH 2T4R B5/n5 80 W (AHCG)",
+          "pages": "286–293"
+        },
+        {
+          "model": "AHDA",
+          "full_name": "7.2.13 AirScale RRH 2T4R B8/n8 120 W (AHDA)",
+          "pages": "294–301"
+        },
+        {
+          "model": "AHDB",
+          "full_name": "7.2.14 AirScale RRH 2T4R B8/B106  ( n8 ) 160 W (AHDB)",
+          "pages": "302–310"
+        },
+        {
+          "model": "AHCH",
+          "full_name": "7.2.15 AirScale RRH 2T4R B18/n18 60 W (AHCH)",
+          "pages": "311–318"
+        },
+        {
+          "model": "AHMA",
+          "full_name": "7.2.16 AirScale RRH 2T4R B20/n20 120 W (AHMA)",
+          "pages": "319–326"
+        },
+        {
+          "model": "AHPC",
+          "full_name": "7.2.17 AirScale RRH 2T4R B28 120 W (AHPC)",
+          "pages": "327–333"
+        },
+        {
+          "model": "AHPD",
+          "full_name": "7.2.18 AirScale RRH 2T4R B28/n28 120 W (AHPD)",
+          "pages": "334–341"
+        },
+        {
+          "model": "AHPE",
+          "full_name": "7.2.19 AirScale RRH 2T4R B28/n28 120 W (AHPE)",
+          "pages": "342–349"
+        },
+        {
+          "model": "AHPJ",
+          "full_name": "7.2.20 AirScale RRH 2T4R B28/n28 160 W (AHPJ)",
+          "pages": "350–357"
+        },
+        {
+          "model": "AHPG",
+          "full_name": "7.2.21 AirScale RRH 2T4R B68/B28  (n28) 120 W (AHPG)",
+          "pages": "358–364"
+        },
+        {
+          "model": "AHOA",
+          "full_name": "7.2.22 AirScale RRH 2T4R B71/n71 120 W (AHOA)",
+          "pages": "365–372"
+        },
+        {
+          "model": "AHGF",
+          "full_name": "7.2.23 AirScale RRH 4T4R B1/n1 160 W (AHGF)",
+          "pages": "373–380"
+        },
+        {
+          "model": "AHEB",
+          "full_name": "7.2.24 AirScale RRH 4T4R B3/n3 160 W (AHEB)",
+          "pages": "381–389"
+        },
+        {
+          "model": "AHEH",
+          "full_name": "7.2.25 AirScale RRH 4T4R B3/n3 160 W (AHEH)",
+          "pages": "390–398"
+        },
+        {
+          "model": "AHCA",
+          "full_name": "7.2.26 AirScale RRH 4T4R B5/n5 160 W (AHCA)",
+          "pages": "399–406"
+        },
+        {
+          "model": "AHCI",
+          "full_name": "7.2.27 AirScale RRH 4T4R B5/B26 (n5/n26) 240 W (AHCI)",
+          "pages": "407–414"
+        },
+        {
+          "model": "AHHB",
+          "full_name": "7.2.28 AirScale RRH 4T4R B7/n7 160 W (AHHB)",
+          "pages": "415–422"
+        },
+        {
+          "model": "AHCF",
+          "full_name": "7.2.29 AirScale RRH 4T4R B26/n26 200 W (AHCF)",
+          "pages": "423–431"
+        },
+        {
+          "model": "AHCC",
+          "full_name": "7.2.30 AirScale RRH 4T4R B26a 100 W (AHCC)",
+          "pages": "432–438"
+        },
+        {
+          "model": "AHPF",
+          "full_name": "7.2.31 AirScale RRH 4T4R B28 240 W (AHPF)",
+          "pages": "439–445"
+        },
+        {
+          "model": "AHPB",
+          "full_name": "7.2.32 AirScale RRH 4T4R B28/n28 320 W (AHPB)",
+          "pages": "446–453"
+        },
+        {
+          "model": "AHPH",
+          "full_name": "7.2.33 AirScale RRH 4T4R B28 320 W (AHPH)",
+          "pages": "454–460"
+        },
+        {
+          "model": "AHNA",
+          "full_name": "7.2.34 AirScale RRH 4T4R B30/n30 100 W (AHNA)",
+          "pages": "461–469"
+        },
+        {
+          "model": "AHGE",
+          "full_name": "7.2.35 AirScale RRH 4T4R B65 160 W (AHGE)",
+          "pages": "470–476"
+        },
+        {
+          "model": "FRIJ",
+          "full_name": "7.2.36 AirScale RRH 4T4R B66/n66 160 W (FRIJ)",
+          "pages": "477–484"
+        },
+        {
+          "model": "AHEGA",
+          "full_name": "7.3.1 AirScale Dual RRH 2T4R B1/B3 (n1/n3) 240 W (AHEGA)",
+          "pages": "485–494"
+        },
+        {
+          "model": "AHEGI",
+          "full_name": "7.3.2 AirScale Dual RRH 2T4R B1/B3 (n1/n3) 240 W (AHEGI)",
+          "pages": "495–503"
+        },
+        {
+          "model": "AHEGB",
+          "full_name": "7.3.3 AirScale Dual RRH 4T4R B1/B3 (n1/n3) 320 W (AHEGB)",
+          "pages": "504–512"
+        },
+        {
+          "model": "AHEGJ",
+          "full_name": "7.3.4 AirScale Dual RRH 4T4R B1/B3 (n1/n3) 320 W (AHEGJ)",
+          "pages": "513–521"
+        },
+        {
+          "model": "AHEGC",
+          "full_name": "7.3.5 AirScale Dual RRH 4T4R B1/B3 (n1/n3) 400 W (AHEGC)",
+          "pages": "522–531"
+        },
+        {
+          "model": "AHEGF",
+          "full_name": "7.3.6 AirScale Dual RRH 4T4R B1/B3 (n1/n3) 400 W (AHEGF)",
+          "pages": "532–540"
+        },
+        {
+          "model": "AHEGG",
+          "full_name": "7.3.7 AirScale Dual RRH 4T4R B1/B3 (n1/n3) 480 W (AHEGG)",
+          "pages": "541–550"
+        },
+        {
+          "model": "AHFIC",
+          "full_name": "7.3.8 AirScale Dual RRH 4T4R B2/B66a (n2/n66a) 320 W (AHFIC)",
+          "pages": "551–559"
+        },
+        {
+          "model": "AHBCA",
+          "full_name": "7.3.9 AirScale Dual RRH 4T4R B5/B13 (n5) 160 W (AHBCA)",
+          "pages": "560–568"
+        },
+        {
+          "model": "AHBCC",
+          "full_name": "7.3.10 AirScale Dual RRH 4T4R B5/B13 (n5 ) 320 W (AHBCC)",
+          "pages": "569–577"
+        },
+        {
+          "model": "AHPCA",
+          "full_name": "7.3.11 AirScale Dual RRH 4T4R B5/B28 (n5/n28) 320 W (AHPCA)",
+          "pages": "578–587"
+        },
+        {
+          "model": "AHPCB",
+          "full_name": "7.3.12 AirScale Dual RRH 4T4R B5/B28 (n5/n28) 320 W (AHPCB)",
+          "pages": "588–595"
+        },
+        {
+          "model": "AHPDA",
+          "full_name": "7.3.13 AirScale Dual RRH 4T4R B8/B28 (n8/n28) 480 W (AHPDA)",
+          "pages": "596–605"
+        },
+        {
+          "model": "AHPDB",
+          "full_name": "7.3.14 AirScale Dual RRH 4T4R B8/B28 (n8/n28) 480 W (AHPDB)",
+          "pages": "606–614"
+        },
+        {
+          "model": "AHPDC",
+          "full_name": "7.3.15 AirScale Dual RRH 4T4R B8/B28 (n8/n28) 480 W (AHPDC)",
+          "pages": "615–623"
+        },
+        {
+          "model": "AHLBA",
+          "full_name": "7.3.16 AirScale Dual RRH 4T4R B12/B14 (n12/n14)  320 W (AHLBA)",
+          "pages": "624–633"
+        },
+        {
+          "model": "AHLOA",
+          "full_name": "7.3.17 AirScale Dual RRH 4T4R B71/B85 (n71 /n85) 240 W (AHLOA)",
+          "pages": "634–643"
+        },
+        {
+          "model": "AHBCD",
+          "full_name": "7.3.18 AirScale Dual RRH 4T4R B13/B26 (n26) 240 W (AHBCD)",
+          "pages": "644–652"
+        },
+        {
+          "model": "AHBOA",
+          "full_name": "7.3.19 AirScale Dual RRH 4T4R B13/B71 (n71) 240 W (AHBOA)",
+          "pages": "653–661"
+        },
+        {
+          "model": "AHFIA",
+          "full_name": "7.3.20 AirScale Dual RRH 4T4R B25/B66a (n25/n66a) 160 W (AHFIA)",
+          "pages": "662–670"
+        },
+        {
+          "model": "AHFIB",
+          "full_name": "7.3.21 AirScale Dual RRH 4T4R B25/B66 (n25/n66) 320 W (AHFIB)",
+          "pages": "671–680"
+        },
+        {
+          "model": "AHFIG",
+          "full_name": "7.3.22 AirScale Dual RRH 4T4R B25/B66 (n25/n66) 480 W (AHFIG)",
+          "pages": "681–690"
+        },
+        {
+          "model": "AHFII",
+          "full_name": "7.3.23 AirScale Dual RRH 4T4R B25/B66 (n25/n66) 480 W (AHFII)",
+          "pages": "691–699"
+        },
+        {
+          "model": "AHBCB",
+          "full_name": "7.3.24 AirScale Dual RRH 4T4R B29/n5 240 W (AHBCB)",
+          "pages": "700–709"
+        },
+        {
+          "model": "AHLOB",
+          "full_name": "7.3.25 AirScale Dual RRH 4T4R B71/B85 (n71/n85) 320 W (AHLOB)",
+          "pages": "710–717"
+        },
+        {
+          "model": "AHPMDA",
+          "full_name": "7.4.1 AirScale Tri RRH 2T2R B8/B20/B28 (n8/n20/n28) 240 W (AHPMDA)",
+          "pages": "718–727"
+        },
+        {
+          "model": "AHPMDI",
+          "full_name": "7.4.2 AirScale RRH 2T2R B8/B20/B28 (n8/n20/n28) 240 W (AHPMDI)",
+          "pages": "728–737"
+        },
+        {
+          "model": "AHPCDB",
+          "full_name": "7.4.3 AirScale Tri RRH 2T4R B5/B8/B28 (n5/n8/n28) 240 W (AHPCDB)",
+          "pages": "738–747"
+        },
+        {
+          "model": "AHPMDB",
+          "full_name": "7.4.4 AirScale Tri RRH 2T4R B8/B20/B28 (n8/n20/n28) 240 W (AHPMDB)",
+          "pages": "748–757"
+        },
+        {
+          "model": "AHPMDJ",
+          "full_name": "7.4.5 AirScale RRH 2T4R B8/B20/B28 (n8/n20/n28) 240 W (AHPMDJ)",
+          "pages": "758–766"
+        },
+        {
+          "model": "AHPMDD",
+          "full_name": "7.4.6 AirScale Tri RRH 2T4R B8/B20/B28 (n8/n20/n28) 320 W (AHPMDD)",
+          "pages": "767–775"
+        },
+        {
+          "model": "AHPMDG",
+          "full_name": "7.4.7 AirScale Tri RRH 2T4R B8/B20/B28 (n8/n20/n28) 320 W (AHPMDG)",
+          "pages": "776–785"
+        },
+        {
+          "model": "AHEGHA",
+          "full_name": "7.4.8 AirScale Tri RRH 4T4R B1/B3/B7 (n1/n3/n7) 640 W (AHEGHA)",
+          "pages": "786–795"
+        },
+        {
+          "model": "AHEGSA",
+          "full_name": "7.4.9 AirScale Tri RRH 4T4R B1/B3/B32 (n1/n3/n75) 480 W (AHEGSA)",
+          "pages": "796–805"
+        },
+        {
+          "model": "AHFIHA",
+          "full_name": "7.4.10 AirScale Tri RRH 4T4R B7/B25/B66 (n7/n25/n66) 640 W (AHFIHA)",
+          "pages": "806–814"
+        },
+        {
+          "model": "AHPMDH",
+          "full_name": "7.4.11 AirScale Tri RRH 4T4R B8/B20/B28 (n8/n20/n28) 320 W (AHPMDH)",
+          "pages": "815–824"
+        },
+        {
+          "model": "AHPMDK",
+          "full_name": "7.4.12 AirScale Tri RRH 4T4R B8/B20/B28 (n8/n20/n28) 560 W (AHPMDK)",
+          "pages": "825–833"
+        },
+        {
+          "model": "AHLBBA",
+          "full_name": "7.4.13 AirScale Tri RRH 4T4R B12/B14/B29 (n12/n14/n29)  370 W (AHLBBA)",
+          "pages": "834–844"
+        },
+        {
+          "model": "AZND/AZNE",
+          "full_name": "8.1 AirScale RRH 2T2R B40 120 W (AZND/AZNE)",
+          "pages": "845–851"
+        },
+        {
+          "model": "AZNA",
+          "full_name": "8.2 AirScale RRH 4T4R B40/n40 160 W (AZNA)",
+          "pages": "852–861"
+        },
+        {
+          "model": "AZHA",
+          "full_name": "8.3 AirScale RRH 4T4R B41/n41 160 W (AZHA)",
+          "pages": "862–869"
+        },
+        {
+          "model": "AZQU",
+          "full_name": "8.4 AirScale RRH 4T4R n77 320 W (AZQU) (eCPRI)",
+          "pages": "870–879"
+        },
+        {
+          "model": "AZHN",
+          "full_name": "8.5 AirScale RRH 8T8R B38/n38 320 W (AZHN) (CPRI/eCPRI)",
+          "pages": "880–889"
+        },
+        {
+          "model": "AZNC",
+          "full_name": "8.6 AirScale RRH 8T8R B40/n40 240 W (AZNC)",
+          "pages": "890–898"
+        },
+        {
+          "model": "AKNA",
+          "full_name": "8.7 AirScale RRH 8T8R B40/n40 320 W eCPRI (AKNA)",
+          "pages": "899–907"
+        },
+        {
+          "model": "AKNB",
+          "full_name": "8.8 AirScale RRH 8T8R  B40/ n40 400 W eCPRI (AKNB)",
+          "pages": "908–916"
+        },
+        {
+          "model": "AKHM",
+          "full_name": "8.9 AirScale RRH 8T8R B41/n41 320 W (AKHM)",
+          "pages": "917–926"
+        },
+        {
+          "model": "AZHL",
+          "full_name": "8.10 AirScale RRH 8T8R B41/n41 320 W CPRI/eCPRI (AZHL)",
+          "pages": "927–936"
+        },
+        {
+          "model": "AZHM",
+          "full_name": "8.11 AirScale RRH 8T8R B41/n41 320 W eCPRI (AZHM)",
+          "pages": "937–946"
+        },
+        {
+          "model": "AKHD",
+          "full_name": "8.12 AirScale RRH 8T8R B41/n41 400 W (AKHD)",
+          "pages": "947–955"
+        },
+        {
+          "model": "AZQP",
+          "full_name": "8.13 AirScale RRH 8T8R B42/n78 160 W CPRI/eCPRI (AZQP)",
+          "pages": "956–965"
+        },
+        {
+          "model": "AZQE",
+          "full_name": "8.14 AirScale RRH 8T8R B42 240 W (AZQE)",
+          "pages": "966–974"
+        },
+        {
+          "model": "AZQF",
+          "full_name": "8.15 AirScale RRH 8T8R B42/n78 240 W (AZQF)",
+          "pages": "975–983"
+        },
+        {
+          "model": "AZQJ",
+          "full_name": "8.16 AirScale RRH 8T8R B42/n78 320 W (eCPRI) (AZQJ)",
+          "pages": "984–993"
+        },
+        {
+          "model": "AZQS",
+          "full_name": "8.17 AirScale RRH 8T8R B42/n78 320 W eCPRI (AZQS)",
+          "pages": "994–1003"
+        },
+        {
+          "model": "AZQO",
+          "full_name": "8.18 AirScale RRH 8T8R n77 160 W (AZQO) (eCPRI)",
+          "pages": "1004–1013"
+        },
+        {
+          "model": "AKQA",
+          "full_name": "8.19 AirScale RRH 8T8R n77/n78 320 W eCPRI (AKQA)",
+          "pages": "1014–1022"
+        },
+        {
+          "model": "AKQW",
+          "full_name": "8.20 AirScale RRH 8T8R n77 320 W (AKQW)",
+          "pages": "1023–1030"
+        },
+        {
+          "model": "AZQW",
+          "full_name": "8.21 AirScale RRH 8T8R n77 320 W eCPRI (AZQW)",
+          "pages": "1031–1040"
+        },
+        {
+          "model": "AKQI",
+          "full_name": "8.22 AirScale RRH 8T8R n77/n78 320 W eCPRI (AKQI)",
+          "pages": "1041–1049"
+        },
+        {
+          "model": "AKQJ",
+          "full_name": "8.23 AirScale RRH 8T8R n77/n78 320 W eCPRI (AKQJ)",
+          "pages": "1050–1058"
+        },
+        {
+          "model": "AKQZ",
+          "full_name": "8.24 AirScale RRH 8T8R n77/n78 320 W eCPRI (AKQZ)",
+          "pages": "1059–1067"
+        },
+        {
+          "model": "AZQG",
+          "full_name": "8.25 AirScale RRH 8T8R n78 320 W eCPRI (AZQG)",
+          "pages": "1068–1075"
+        },
+        {
+          "model": "AZQH",
+          "full_name": "8.26 AirScale RRH 8T8R n78 320 W CPRI/eCPRI (AZQH)",
+          "pages": "1076–1083"
+        },
+        {
+          "model": "AZQI",
+          "full_name": "8.27 AirScale RRH 8T8R n78 320 W (eCPRI) (AZQI)",
+          "pages": "1084–1093"
+        },
+        {
+          "model": "AZQL",
+          "full_name": "8.28 AirScale RRH 8T8R n78 320 W eCPRI (AZQL)",
+          "pages": "1094–1101"
+        },
+        {
+          "model": "AZTA",
+          "full_name": "8.29 AirScale RRH 8T8R n79 192 W eCPRI (AZTA)",
+          "pages": "1102–1110"
+        },
+        {
+          "model": "AKFA",
+          "full_name": "8.30 AirScale RRH 8T8R n101 240 W (AKFA)",
+          "pages": "1111–1119"
+        },
+        {
+          "model": "AZRB",
+          "full_name": "9.1 AirScale mRRH 2T B46 UNII 1+2+3 1 W (AZRB)",
+          "pages": "1120–1126"
+        },
+        {
+          "model": "AWHHK",
+          "full_name": "9.3 AirScale mRRH 2T2R n41 200 W (AWHHK)",
+          "pages": "1135–1141"
+        },
+        {
+          "model": "AHGB",
+          "full_name": "9.4 AirScale mRRH 4T4R B1/n1 20 W (AHGB)",
+          "pages": "1142–1149"
+        },
+        {
+          "model": "AHFB",
+          "full_name": "9.5 AirScale mRRH 4T4R B2/B25 (n2/n25) 20 W (AHFB)",
+          "pages": "1150–1157"
+        },
+        {
+          "model": "AWMFIA",
+          "full_name": "9.6 AirScale Dual mRRH 4T4R B2/B4/B10/B25/B66 (n2/n25/n66) 160 W (AWMFIA)",
+          "pages": "1158–1167"
+        },
+        {
+          "model": "AHEJ",
+          "full_name": "9.7 AirScale mRRH 4T4R B3/n3 20 W (AHEJ)",
+          "pages": "1168–1175"
+        },
+        {
+          "model": "AHIB",
+          "full_name": "9.8 AirScale mRRH 4T4R B4/B10/B66 (n66) 20 W (AHIB)",
+          "pages": "1176–1183"
+        },
+        {
+          "model": "AHCE",
+          "full_name": "9.9 AirScale mRRH 4T4R B5/n5 20 W (AHCE)",
+          "pages": "1184–1191"
+        },
+        {
+          "model": "AHHA",
+          "full_name": "9.10 AirScale mRRH 4T4R B7/n7 20 W (AHHA)",
+          "pages": "1192–1198"
+        },
+        {
+          "model": "AHBB",
+          "full_name": "9.11 AirScale mRRH 4T4R B13 20 W (AHBB)",
+          "pages": "1199–1206"
+        },
+        {
+          "model": "AHBC",
+          "full_name": "9.12 AirScale mRRH 4T4R B14 20 W (AHBC)",
+          "pages": "1207–1214"
+        },
+        {
+          "model": "AWHKB",
+          "full_name": "9.13 AirScale mRRH 4T4R B24/n24 8 W (AWHKB)",
+          "pages": "1215–1222"
+        },
+        {
+          "model": "AWHHI",
+          "full_name": "9.14 AirScale mRRH 4T4R  B38/n38  80 W (AWHHI)",
+          "pages": "1223–1230"
+        },
+        {
+          "model": "AWHNA",
+          "full_name": "9.15 AirScale mRRH 4T4R  B40/ n40 80 W (AWHNA)",
+          "pages": "1231–1239"
+        },
+        {
+          "model": "AWHHD",
+          "full_name": "9.16 AirScale mRRH 4T4R B41/n41 80 W (AWHHD)",
+          "pages": "1240–1247"
+        },
+        {
+          "model": "AWHHF",
+          "full_name": "9.17 AirScale mRRH 4T4R B41/n41 80 W (AWHHF)",
+          "pages": "1248–1255"
+        },
+        {
+          "model": "CBRS",
+          "full_name": "9.18 AirScale mRRH 4T4R B42/B43/B48 (n48) (CBRS) 20 W (AZQC)",
+          "pages": "1256–1263"
+        },
+        {
+          "model": "AZQD",
+          "full_name": "9.19 AirScale mRRH 4T4R B42/n78 20 W (AZQD)",
+          "pages": "1264–1271"
+        },
+        {
+          "model": "AZQR",
+          "full_name": "9.20 AirScale mRRH 4T4R B43/n78 20 W (AZQR)",
+          "pages": "1272–1278"
+        },
+        {
+          "model": "AWHQU",
+          "full_name": "9.21 AirScale mRRH 4T4R  B48/n48  20 W (AWHQU)",
+          "pages": "1279–1287"
+        },
+        {
+          "model": "AWHNB",
+          "full_name": "9.22 AirScale mRRH 4T4R B53/n53 1 W (AWHNB)",
+          "pages": "1288–1296"
+        },
+        {
+          "model": "AWHHJ",
+          "full_name": "9.23 AirScale mRRH 4T4R n41 160 W (AWHHJ)",
+          "pages": "1297–1304"
+        },
+        {
+          "model": "AWHQM",
+          "full_name": "9.24 AirScale mRRH 4T4R n77 20 W (AWHQM)",
+          "pages": "1305–1313"
+        },
+        {
+          "model": "AWHQ3",
+          "full_name": "9.25 AirScale mRRH 4T4R n77 80 W (AWHQ3)",
+          "pages": "1314–1322"
+        },
+        {
+          "model": "AWHQN",
+          "full_name": "9.26 AirScale mRRH 4T4R n77 80 W (AWHQN)",
+          "pages": "1323–1331"
+        },
+        {
+          "model": "AWHQE",
+          "full_name": "9.27 AirScale mRRH 4T4R n78 40 W (AWHQE)",
+          "pages": "1332–1340"
+        },
+        {
+          "model": "AWHQF",
+          "full_name": "9.28 AirScale mRRH 4T4R n78 40 W (AWHQF)",
+          "pages": "1341–1349"
+        },
+        {
+          "model": "AWHQG",
+          "full_name": "9.29 AirScale mRRH 4T4R n78 40 W (AWHQG)",
+          "pages": "1350–1356"
+        },
+        {
+          "model": "AWHQV",
+          "full_name": "9.30 AirScale mRRH 4T4R n78 40 W (AWHQV)",
+          "pages": "1357–1364"
+        },
+        {
+          "model": "AWHQ2",
+          "full_name": "9.31 AirScale mRRH 4T4R n78 80 W (AWHQ2)",
+          "pages": "1365–1373"
+        },
+        {
+          "model": "AWHTA",
+          "full_name": "9.32 AirScale mRRH 4T4R n79 80 W (AWHTA)",
+          "pages": "1374–1383"
+        },
+        {
+          "model": "AHQK",
+          "full_name": "11.1 AirScale RIU 8T8R n78 (AHQK) eCPRI",
+          "pages": "1412–1417"
+        }
+      ]
+    }
+  },
+  "total_chunks_written": 2309
+}
